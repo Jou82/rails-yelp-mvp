@@ -1,0 +1,29 @@
+<%# app/views/restaurants/index.html.erb %>
+<div class="d-flex justify-content-between align-items-center mb-4">
+  <h2>Restaurants</h2>
+  <%= link_to "+ New", new_restaurant_path, class: "btn btn-sm btn-outline-primary" %>
+</div>
+
+<table class="table table-hover">
+  <tbody>
+    <% @restaurants.each do |restaurant| %>
+      <tr>
+        <td>
+          <%= link_to restaurant.name, restaurant_path(restaurant), class: "fw-bold text-decoration-none" %>
+          <div class="small text-muted">
+            <%= restaurant.address.split(',').first %> •
+            <span class="badge bg-secondary"><%= restaurant.category.capitalize %></span>
+          </div>
+        </td>
+        <td class="text-end align-middle">
+          <% if restaurant.reviews.any? %>
+            <span class="text-warning">★</span> <%= number_with_precision(restaurant.reviews.average(:rating), precision: 1) %>
+            <span class="text-muted">(<%= restaurant.reviews.count %>)</span>
+          <% else %>
+            <span class="text-muted">0 reviews</span>
+          <% end %>
+        </td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
