@@ -1,28 +1,10 @@
-/* app/assets/stylesheets/application.css */
-
-body {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  min-height: 100vh;
-  font-family: 'Helvetica', 'Arial', sans-serif;
-}
-
-.container {
-  background-color: rgba(255, 255, 255, 0.95);
-  border-radius: 20px;
-  padding: 30px;
-  margin-top: 30px;
-  margin-bottom: 30px;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-}
-
-/* Ajuste para os cards ficarem com fundo branco */
-.card, .list-group-item, .table {
-  background-color: transparent !important;
-  border: 1px solid rgba(0,0,0,0.08);
-}
-
-/* Navbar transparente */
-.navbar {
-  background-color: rgba(0,0,0,0.2) !important;
-  backdrop-filter: blur(10px);
-}
+/*
+ * This is a manifest file that'll be compiled into application.css.
+ *
+ * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
+ * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
+ * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
+ * depending on specificity.
+ *
+ * Consider organizing styles into separate files for maintainability.
+ */
